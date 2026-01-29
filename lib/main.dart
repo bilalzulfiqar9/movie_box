@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'core/theme/app_theme.dart';
-import 'features/movie/presentation/cubit/upcoming_movies_cubit.dart';
-import 'features/movie/presentation/pages/movie_list_screen.dart';
+import 'package:movie_box/cubits/upcoming_movies_cubit.dart';
+import 'package:movie_box/utils/theme/app_theme.dart';
+import 'package:movie_box/views/screens/movie_list_screen.dart';
 import 'injection_container.dart' as di;
 
 void main() async {
