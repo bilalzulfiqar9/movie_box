@@ -105,10 +105,10 @@ class _MovieDetailContentState extends State<_MovieDetailContent> {
                               begin: Alignment.topCenter,
                               end: Alignment.bottomCenter,
                               colors: [
-                                ColorName.black.withOpacity(0.3),
+                                ColorName.black.withAlpha((0.3 * 255).round()),
                                 Colors.transparent,
-                                ColorName.black.withOpacity(0.6),
-                                ColorName.black.withOpacity(0.9),
+                                ColorName.black.withAlpha((0.6 * 255).round()),
+                                ColorName.black.withAlpha((0.9 * 255).round()),
                               ],
                               stops: const [0.0, 0.3, 0.7, 1.0],
                             ),
@@ -350,7 +350,7 @@ class _TrailerPlayerScreenState extends State<_TrailerPlayerScreen> {
               child: TextButton(
                 onPressed: () => Navigator.pop(context),
                 style: TextButton.styleFrom(
-                  backgroundColor: Colors.white.withOpacity(0.2),
+                  backgroundColor: Colors.white.withAlpha((0.2 * 255).round()),
                   padding: const EdgeInsets.symmetric(
                     horizontal: 16,
                     vertical: 8,

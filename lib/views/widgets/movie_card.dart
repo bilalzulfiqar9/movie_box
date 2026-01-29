@@ -33,10 +33,10 @@ class MovieCard extends StatelessWidget {
         child: Container(
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(16),
-            gradient: LinearGradient(
+              gradient: LinearGradient(
               begin: Alignment.topCenter,
               end: Alignment.bottomCenter,
-              colors: [Colors.transparent, ColorName.black.withOpacity(0.7)],
+              colors: [Colors.transparent, ColorName.black.withAlpha((0.7 * 255).round())],
             ),
           ),
           padding: const EdgeInsets.all(20),

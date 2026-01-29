@@ -229,7 +229,7 @@ class ScreenPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final paint = Paint()
-      ..color = ColorName.blue.withOpacity(0.3)
+      ..color = ColorName.blue.withAlpha((0.3 * 255).round())
       ..style = PaintingStyle.stroke
       ..strokeWidth = 2;
 

@@ -94,7 +94,7 @@ class _SearchScreenContent extends StatelessWidget {
                           Expanded(
                             child: ListView.separated(
                               itemCount: state.movies.length,
-                              separatorBuilder: (_, __) =>
+                              separatorBuilder: (_, _) =>
                                   const SizedBox(height: 20),
                               itemBuilder: (context, index) {
                                 final movie = state.movies[index];
@@ -123,7 +123,7 @@ class _SearchScreenContent extends StatelessWidget {
                                           width: 130,
                                           height: 100,
                                           fit: BoxFit.cover,
-                                          errorWidget: (_, __, ___) =>
+                                          errorWidget: (_, _, _) =>
                                               Container(
                                                 color: Colors.grey,
                                                 width: 130,
@@ -244,11 +244,11 @@ class _SearchScreenContent extends StatelessWidget {
         return Container(
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(10),
-            image: DecorationImage(
+              image: DecorationImage(
               image: NetworkImage(category['img']!),
               fit: BoxFit.cover,
               colorFilter: ColorFilter.mode(
-                Colors.black.withOpacity(0.3),
+                Colors.black.withAlpha((0.3 * 255).round()),
                 BlendMode.darken,
               ),
             ),
