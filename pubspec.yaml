@@ -20,14 +20,14 @@ dependencies:
   youtube_player_flutter: ^9.1.3
   google_fonts: ^8.0.0
   intl: ^0.20.2
-  flutter_svg: ^2.0.7 # Added for flutter_gen integration
+  flutter_svg: ^2.0.7  
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
-  build_runner: ^2.4.6 # Added
-  flutter_gen_runner: ^5.3.1 # Added
+  build_runner: ^2.4.6  
+  flutter_gen_runner: ^5.3.1 
 
 flutter_gen:
   integrations:
@@ -42,9 +42,7 @@ flutter:
 
   assets:
     - assets/images/
-    # - assets/colors/  # Not needed in assets section for parsing, but usually safe to omit or include if strictly assets. Flutter_gen reads explicitly from input.
-    # The actual assets for images need to be there for flutter to bundle them.
-
+ 
   fonts:
     - family: Poppins
       fonts:
