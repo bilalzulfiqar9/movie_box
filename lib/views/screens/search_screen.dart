@@ -181,52 +181,52 @@ class _SearchScreenContent extends StatelessWidget {
       {
         'name': 'Comedies',
         'img':
-            'https://image.tmdb.org/t/p/w500/tyjXXlexbNZQ0ZT1KEJSlQtBirqc.jpg', // Greenland 2 (Placeholder)
+            'https://image.tmdb.org/t/p/w500/tyjXXlexbNZQ0ZT1KEJSlQtBirqc.jpg',  
       },
       {
         'name': 'Crime',
         'img':
-            'https://image.tmdb.org/t/p/w500/7dQTiLcUKw8chDiLj8TgPXxRuED.jpg', // Sinners
+            'https://image.tmdb.org/t/p/w500/7dQTiLcUKw8chDiLj8TgPXxRuED.jpg',  
       },
       {
         'name': 'Family',
         'img':
-            'https://image.tmdb.org/t/p/w500/vMxOmgmBGegjVObjlb8ugsjGgkD.jpg', // The Tank
+            'https://image.tmdb.org/t/p/w500/vMxOmgmBGegjVObjlb8ugsjGgkD.jpg',  
       },
       {
         'name': 'Documentaries',
         'img':
-            'https://image.tmdb.org/t/p/w500/uiSaYXR0jLLWma0EPA1tcBhX6wT.jpg', // From the Ashes
+            'https://image.tmdb.org/t/p/w500/uiSaYXR0jLLWma0EPA1tcBhX6wT.jpg', 
       },
       {
         'name': 'Dramas',
         'img':
-            'https://image.tmdb.org/t/p/w500/uHavtqbnMDcwqVK9Y94ZQSWxtCw.jpg', // The Big Fake
+            'https://image.tmdb.org/t/p/w500/uHavtqbnMDcwqVK9Y94ZQSWxtCw.jpg',  
       },
       {
         'name': 'Fantasy',
         'img':
-            'https://image.tmdb.org/t/p/w500/1RgPyOhN4DRs225BGTlHJqCudII.jpg', // Demon Slayer
+            'https://image.tmdb.org/t/p/w500/1RgPyOhN4DRs225BGTlHJqCudII.jpg',  
       },
       {
         'name': 'Holidays',
         'img':
-            'https://image.tmdb.org/t/p/w500/tcheoA2nPATCm2vvXw2hZsnm7nZ.jpg', // IT
+            'https://image.tmdb.org/t/p/w500/tcheoA2nPATCm2vvXw2hZsnm7nZ.jpg', 
       },
       {
         'name': 'Horror',
         'img':
-            'https://image.tmdb.org/t/p/w500/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg', // War of the Worlds
+            'https://image.tmdb.org/t/p/w500/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg',  
       },
       {
         'name': 'Sci-Fi',
         'img':
-            'https://image.tmdb.org/t/p/w500/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg', // Marty Supreme
+            'https://image.tmdb.org/t/p/w500/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg', 
       },
       {
         'name': 'Thriller',
         'img':
-            'https://image.tmdb.org/t/p/w500/7dQTiLcUKw8chDiLj8TgPXxRuED.jpg', // Sinners
+            'https://image.tmdb.org/t/p/w500/7dQTiLcUKw8chDiLj8TgPXxRuED.jpg', 
       },
     ];
 
