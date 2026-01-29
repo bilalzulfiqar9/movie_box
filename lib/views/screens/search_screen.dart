@@ -14,8 +14,7 @@ class SearchScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return BlocProvider(
-      create: (_) =>
-          di.sl<SearchMoviesCubit>(), 
+      create: (_) => di.sl<SearchMoviesCubit>(),
       child: const _SearchScreenContent(),
     );
   }
@@ -43,9 +42,7 @@ class _SearchScreenContent extends StatelessWidget {
                     color: ColorName.primaryDark,
                   ),
                   filled: true,
-                  fillColor: const Color(
-                    0xFFEFEFEF,
-                  ), 
+                  fillColor: const Color(0xFFEFEFEF),
                   border: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(30),
                     borderSide: BorderSide.none,
@@ -54,7 +51,7 @@ class _SearchScreenContent extends StatelessWidget {
                   suffixIcon: IconButton(
                     icon: const Icon(Icons.close, color: ColorName.primaryDark),
                     onPressed: () {
-                       context.read<SearchMoviesCubit>().search('');
+                      context.read<SearchMoviesCubit>().search('');
                       FocusManager.instance.primaryFocus?.unfocus();
                     },
                   ),
@@ -123,12 +120,11 @@ class _SearchScreenContent extends StatelessWidget {
                                           width: 130,
                                           height: 100,
                                           fit: BoxFit.cover,
-                                          errorWidget: (_, _, _) =>
-                                              Container(
-                                                color: Colors.grey,
-                                                width: 130,
-                                                height: 100,
-                                              ),
+                                          errorWidget: (_, _, _) => Container(
+                                            color: Colors.grey,
+                                            width: 130,
+                                            height: 100,
+                                          ),
                                         ),
                                       ),
                                       const SizedBox(width: 20),
@@ -185,45 +181,52 @@ class _SearchScreenContent extends StatelessWidget {
       {
         'name': 'Comedies',
         'img':
-            'https://via.placeholder.com/300x200/FF0000/FFFFFF?text=Comedies',
+            'https://image.tmdb.org/t/p/w500/tyjXXlexbNZQ0ZT1KEJSlQtBirqc.jpg', // Greenland 2 (Placeholder)
       },
       {
         'name': 'Crime',
-        'img': 'https://via.placeholder.com/300x200/000000/FFFFFF?text=Crime',
+        'img':
+            'https://image.tmdb.org/t/p/w500/7dQTiLcUKw8chDiLj8TgPXxRuED.jpg', // Sinners
       },
       {
         'name': 'Family',
-        'img': 'https://via.placeholder.com/300x200/00FF00/000000?text=Family',
+        'img':
+            'https://image.tmdb.org/t/p/w500/vMxOmgmBGegjVObjlb8ugsjGgkD.jpg', // The Tank
       },
       {
         'name': 'Documentaries',
-        'img': 'https://via.placeholder.com/300x200/0000FF/FFFFFF?text=Docs',
+        'img':
+            'https://image.tmdb.org/t/p/w500/uiSaYXR0jLLWma0EPA1tcBhX6wT.jpg', // From the Ashes
       },
       {
         'name': 'Dramas',
-        'img': 'https://via.placeholder.com/300x200/FFA500/FFFFFF?text=Dramas',
+        'img':
+            'https://image.tmdb.org/t/p/w500/uHavtqbnMDcwqVK9Y94ZQSWxtCw.jpg', // The Big Fake
       },
       {
         'name': 'Fantasy',
-        'img': 'https://via.placeholder.com/300x200/800080/FFFFFF?text=Fantasy',
+        'img':
+            'https://image.tmdb.org/t/p/w500/1RgPyOhN4DRs225BGTlHJqCudII.jpg', // Demon Slayer
       },
       {
         'name': 'Holidays',
         'img':
-            'https://via.placeholder.com/300x200/FFFF00/000000?text=Holidays',
+            'https://image.tmdb.org/t/p/w500/tcheoA2nPATCm2vvXw2hZsnm7nZ.jpg', // IT
       },
       {
         'name': 'Horror',
-        'img': 'https://via.placeholder.com/300x200/808080/FFFFFF?text=Horror',
+        'img':
+            'https://image.tmdb.org/t/p/w500/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg', // War of the Worlds
       },
       {
         'name': 'Sci-Fi',
-        'img': 'https://via.placeholder.com/300x200/008080/FFFFFF?text=Sci-Fi',
+        'img':
+            'https://image.tmdb.org/t/p/w500/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg', // Marty Supreme
       },
       {
         'name': 'Thriller',
         'img':
-            'https://via.placeholder.com/300x200/A52A2A/FFFFFF?text=Thriller',
+            'https://image.tmdb.org/t/p/w500/7dQTiLcUKw8chDiLj8TgPXxRuED.jpg', // Sinners
       },
     ];
 
@@ -244,7 +247,7 @@ class _SearchScreenContent extends StatelessWidget {
         return Container(
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(10),
-              image: DecorationImage(
+            image: DecorationImage(
               image: NetworkImage(category['img']!),
               fit: BoxFit.cover,
               colorFilter: ColorFilter.mode(
